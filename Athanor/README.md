@@ -2,6 +2,8 @@
 
 Room, delay and space for the MPC: a tape **slap** and a tape **delay** (two lines on one tape engine, the delay with ping-pong) feeding a vintage-style **plate** reverb. Athanor is the space plugin of the Auxiox suite (Azoth, Calcinator, Athanor, Adept); it takes over the echo of Punchline and Patina.
 
+**Site:** [auxiox.com/plugins/athanor](https://auxiox.com/plugins/athanor): every page, the programs, the install steps and the downloads.
+
 **Requirements:** MPC OS **3.10.1 or later**, with **Preferences → Enhancements (Beta) → Enable Enhancements** and **External Plugin Support** switched on. It runs on 32-bit and 64-bit MPCs.
 
 **MPC Sample:** Athanor also runs there as a Knob FX (firmware 1.4.0 or later; MIDI Config → Dev Enhancements (Beta), then Custom Plug-In Support), installed through the MPC Sample's microSD card in SD Card Access mode (`docs/knob-fx.md`). Its knobs are **Time** (Slap Time), **Fbk** (Slap Fbk: with TIME, a repeating echo, since DELAY cannot be switched on there) and **Mix** (knob 3, as in every suite plugin); with SHIFT, **Decay** (Plate RT), **PreDly** (Pre-Delay) and **Damp** (Plate Damp).

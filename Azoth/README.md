@@ -2,6 +2,8 @@
 
 Drum punch and character for the MPC: a zero-latency **transient shaper**, then **harmonics** (bass harmonics, an exciter, a mid compressor, a high shelf and a clip / limit stage), then the measured **MPC2000 / MPC3000 output stage**, with a dry/wet mix whose dry path is delayed to match. Azoth is the drum plugin of the Auxiox suite (Azoth, Calcinator, Athanor, Adept). It takes over Punchline's SHAPER, HARMONICS and OUTS; Punchline's COMP and FILTER go to Adept, and its ECHO went to Athanor.
 
+**Site:** [auxiox.com/plugins/azoth](https://auxiox.com/plugins/azoth): every page, the programs, the install steps and the downloads.
+
 **Requirements:** MPC OS **3.10.1 or later**, with **Preferences → Enhancements (Beta) → Enable Enhancements** and **External Plugin Support** switched on. It runs on 32-bit and 64-bit MPCs.
 
 **MPC Sample:** Azoth also runs there as a Knob FX (firmware 1.4.0 or later; MIDI Config → Dev Enhancements (Beta), then Custom Plug-In Support), installed through the MPC Sample's microSD card in SD Card Access mode (`docs/knob-fx.md`). Its knobs are **Attack**, **Sustain** and **Mix**; with SHIFT, **Att Sens**, **Att Dur** and **Sus Dur**. They are all SHAPER controls: HARMONICS and OUTS are off at Init, and the MPC Sample has no screen to switch them on.

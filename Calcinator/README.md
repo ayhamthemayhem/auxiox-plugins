@@ -2,6 +2,8 @@
 
 Retro colour for the MPC: the path a sound took through old equipment, in that equipment's order. A **character distortion** (the amp or pedal at the source), a **console** (the desk it was recorded through), a **tape machine** (the tape it went onto) and a **record** (the disc it was cut to). Each one switches on and off and has its own **Amount**, and one **AMOUNT** knob scales them all. Calcinator is the colour plugin of the Auxiox suite (Azoth, Calcinator, Athanor, Adept). It takes over Patina's DISTORT, CONSOLE, TAPE and VINYL. Patina's ECHO and its tape delay went to Athanor; ENHANCE and FILTER go to Adept.
 
+**Site:** [auxiox.com/plugins/calcinator](https://auxiox.com/plugins/calcinator): every page, the programs, the install steps and the downloads.
+
 **Requirements:** MPC OS **3.10.1 or later**, with **Preferences → Enhancements (Beta) → Enable Enhancements** and **External Plugin Support** switched on. It runs on 32-bit and 64-bit MPCs.
 
 **MPC Sample:** Calcinator also runs there as a Knob FX (firmware 1.4.0 or later; MIDI Config → Dev Enhancements (Beta), then Custom Plug-In Support), installed through the MPC Sample's microSD card in SD Card Access mode (`docs/knob-fx.md`). Its knobs are **Amount**, **Crackle** and **Mix**; with SHIFT, **Wow** (VINYL's wow depth), **Flux** and **Hiss** (TAPE's). TAPE and VINYL are on at Init, so all six do something there.

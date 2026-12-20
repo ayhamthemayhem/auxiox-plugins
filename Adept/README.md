@@ -2,6 +2,8 @@
 
 EQ and master for the MPC: a one-knob **filter**, a seven-band **EQ**, a VCA **bus compressor**, a five-band harmonic **enhancer** and a look-ahead **limiter**, in the order a mastering engineer works. Adept is the master plugin of the Auxiox suite (Azoth, Calcinator, Athanor, Adept): it goes last on the master. FILTER and COMP come from Punchline, ENHANCE from Patina; the EQ and LIMIT are new.
 
+**Site:** [auxiox.com/plugins/adept](https://auxiox.com/plugins/adept): every page, the programs, the install steps and the downloads.
+
 **Requirements:** MPC OS **3.10.1 or later**, with **Preferences → Enhancements (Beta) → Enable Enhancements** and **External Plugin Support** switched on. It runs on 32-bit and 64-bit MPCs.
 
 **MPC Sample:** Adept also runs there as a Knob FX (firmware 1.4.0 or later; MIDI Config → Dev Enhancements (Beta), then Custom Plug-In Support), installed through the MPC Sample's microSD card in SD Card Access mode (`docs/knob-fx.md`). Its knobs are **Low** and **High** (the EQ's shelves) and **Output** (knob 3, the suite's level slot: Adept has no Mix); with SHIFT, **Mid** (the EQ's mid bell), **Drive** and **Ceiling** (the limiter's). The EQ and LIMIT are on at Init, so all six work there.
